@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HUN 貳 - Location &amp; Footer</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ef5b06",
+                        "background-light": "#f8f6f5",
+                        "background-dark": "#23160f",
+                        "surface": "#FFEDD2",
+                        "charcoal": "#2D231F",
+                        "dough": "#FFFDF7"
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+                    boxShadow: {
+                        'brutal': '6px 6px 0px 0px #2D231F',
+                        'brutal-hover': '2px 2px 0px 0px #2D231F',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .custom-underline {
+            position: relative;
+            display: inline-block;
+        }
+        .custom-underline::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 3px;
+            bottom: -2px;
+            left: 0;
+            background-color: #ef5b06;
+            transform: scaleX(0);
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+            border-radius: 2px;
+        }
+        .custom-underline:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+    </style>
+</head>
+<body class="bg-dough font-display text-charcoal antialiased">
+<!-- Header -->
+<header class="flex items-center justify-between px-6 py-4 lg:px-10 max-w-7xl mx-auto">
+<a class="flex items-center justify-center w-10 h-10 border-[3px] border-charcoal bg-surface rounded-full hover:bg-primary transition-colors shadow-brutal hover:shadow-brutal-hover hover:translate-x-[4px] hover:translate-y-[4px] group" href="index.html">
+<span class="material-symbols-outlined text-charcoal group-hover:text-white transition-colors">arrow_back</span>
+</a>
+</header>
+<!-- Location Section -->
+<section class="py-16 px-6 md:px-12 lg:px-24 max-w-7xl mx-auto">
+<h2 class="text-4xl md:text-5xl font-bold text-center mb-12 text-primary tracking-wide drop-shadow-[2px_2px_0px_#2D231F]">
+            來找我們玩！
+        </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-stretch">
+<!-- Contact Card (Shared Component Modified for Style) -->
+<div class="bg-surface rounded-lg border-[3px] border-charcoal shadow-brutal p-8 flex flex-col justify-center relative overflow-hidden transition-all duration-300 hover:shadow-brutal-hover hover:translate-x-[4px] hover:translate-y-[4px]">
+<!-- Decorative element -->
+<div class="absolute -top-4 -right-4 w-16 h-16 bg-primary rounded-full border-[3px] border-charcoal opacity-20"></div>
+<div class="space-y-8 relative z-10">
+<div>
+<p class="text-charcoal/70 text-sm font-bold uppercase tracking-wider mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+                            Address
+                        </p>
+<a class="text-2xl font-bold text-charcoal transition-colors hover:text-primary custom-underline block w-max" href="#">
+                            台中市西屯區文華路217-8號
+                        </a>
+</div>
+<div>
+<p class="text-charcoal/70 text-sm font-bold uppercase tracking-wider mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">call</span>
+                            Phone
+                        </p>
+<a class="text-2xl font-bold text-charcoal transition-colors hover:text-primary custom-underline block w-max" href="tel:04-2451-6722">
+                            04-2451-6722
+                        </a>
+</div>
+<div>
+<p class="text-charcoal/70 text-sm font-bold uppercase tracking-wider mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">schedule</span>
+                            Hours
+                        </p>
+<p class="text-xl font-semibold text-charcoal">
+                            11:00 - 15:30<br/>
+<span class="mt-1 inline-block">17:00 - 22:00</span>
+</p>
+</div>
+</div>
+</div>
+<!-- Map Frame -->
+<a href="https://www.google.com/maps/search/?api=1&query=台中市西屯區文華路217-8號" target="_blank" class="block bg-white rounded-lg border-[3px] border-charcoal shadow-brutal p-2 h-[400px] md:h-auto min-h-[400px] relative group hover:shadow-brutal-hover hover:translate-x-[4px] hover:translate-y-[4px] transition-all cursor-pointer">
+<!-- Tape graphic simulation -->
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 bg-yellow-200/80 border-2 border-charcoal/30 rotate-2 z-10 shadow-sm"></div>
+<div class="w-full h-full rounded border-2 border-charcoal overflow-hidden bg-gray-200 relative">
+<!-- Fallback image if iframe fails/takes time, using data-location -->
+<div class="absolute inset-0 bg-center bg-cover" data-alt="A stylized, illustrative map view of Taichung city with bright, warm colors highlighting the Feng Chia area" data-location="Taichung" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCzNru6xfIq6xM-Ps8eFCJEriyGLqMOfPdkulFyRJCQDpldUaMFwZRVRuR6qzTlAnvtK--u9pSs3sCCX3OZ400kGtiDv3RqJbAzA2nk4PE-eS09gh0UPDfhXpb76fKycLJSzFpj6rzMdsGcQYoM_2Gg4oNE89fHbMzW7gQ9PhuHPPyUeVAMTXfyRQfr6Pf6rZNkTwmIxTqa2eBJ0oxIlQTYGsYng_4MfY3FHaJgTfow3S3fxWcftAGKHiaUO7DMpZiO-j04JB-19Zk');"></div>
+<!-- Placeholder for actual map -->
+<div class="absolute inset-0 flex items-center justify-center bg-black/10 backdrop-blur-[2px]">
+<span class="material-symbols-outlined text-6xl text-charcoal bg-white rounded-full p-4 border-4 border-charcoal" style="font-variation-settings: 'FILL' 1;">map</span>
+</div>
+</div>
+</a>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-charcoal text-dough h-20 flex items-center justify-center border-t-[3px] border-charcoal mt-12">
+<p class="font-bold tracking-widest text-sm md:text-base">
+            © 2023 HUN 貳. Stay Hungry.
+        </p>
+</footer>
+</body></html>

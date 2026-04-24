@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HUN 貳 - 招牌橘醬 ✕ 森林秘境</title>
+<!-- Google Fonts: Lexend -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ef5b06",
+            "background-light": "#f8f6f5",
+            "background-dark": "#23160f",
+            "cream": "#FFEDD2",
+            "charcoal": "#2D231F",
+            "forest": "#3A5A40",
+            "mustard": "#E0A800",
+          },
+          fontFamily: {
+            "display": ["Lexend", "Noto Sans", "sans-serif"],
+            "body": ["Lexend", "Noto Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem", 
+            "lg": "1rem", 
+            "xl": "1.5rem", 
+            "full": "9999px"
+          },
+          boxShadow: {
+            'brutal': '6px 6px 0px 0px #2D231F',
+          },
+          animation: {
+            'morph': 'morph 8s ease-in-out infinite',
+          },
+          keyframes: {
+            morph: {
+              '0%, 100%': { borderRadius: '40% 60% 70% 30% / 40% 50% 60% 50%' },
+              '34%': { borderRadius: '70% 30% 50% 50% / 30% 30% 70% 70%' },
+              '67%': { borderRadius: '100% 60% 60% 100% / 100% 100% 60% 60%' },
+            }
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Lexend', 'Noto Sans', sans-serif;
+      background-color: theme('colors.background-light');
+      color: theme('colors.charcoal');
+      overflow-x: hidden;
+    }
+    
+    .border-thick {
+      border: 3px solid theme('colors.charcoal');
+    }
+
+    .blob-shape {
+      border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+    }
+  </style>
+</head>
+<body class="antialiased min-h-screen selection:bg-primary selection:text-white relative">
+<!-- Header -->
+<header class="absolute top-0 left-0 w-full flex items-center justify-between px-6 py-4 lg:px-10 z-50">
+<a class="flex items-center justify-center w-10 h-10 border-[3px] border-charcoal bg-cream rounded-full hover:bg-mustard transition-colors shadow-brutal hover:shadow-brutal-hover hover:translate-x-[4px] hover:translate-y-[4px] group" href="index.html">
+<span class="material-symbols-outlined text-charcoal group-hover:text-charcoal transition-colors">arrow_back</span>
+</a>
+</header>
+<!-- Main Content Wrapper -->
+<main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 overflow-hidden relative">
+<!-- Decorative Elements (Background) -->
+<div class="absolute top-10 left-10 text-primary opacity-20 transform -rotate-12 select-none pointer-events-none">
+<span class="material-symbols-outlined" style="font-size: 120px; font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<div class="absolute bottom-20 right-10 text-primary opacity-20 transform rotate-45 select-none pointer-events-none">
+<span class="material-symbols-outlined" style="font-size: 80px; font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+<!-- Section Heading -->
+<div class="text-center mb-20 relative z-10">
+<h2 class="text-4xl md:text-5xl lg:text-6xl font-black text-charcoal tracking-tight mb-4 inline-block relative">
+        招牌橘醬 ✕ 森林秘境
+        <svg class="absolute -bottom-4 left-0 w-full text-primary h-4" preserveaspectratio="none" viewbox="0 0 200 20">
+<path d="M0,10 C50,20 150,0 200,10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+</h2>
+<p class="text-lg md:text-xl text-charcoal/80 mt-6 max-w-2xl mx-auto font-medium">
+        沉浸在特製橘醬的美味與充滿綠意的森林系工業風空間中
+      </p>
+</div>
+<!-- Z-Pattern Layout -->
+<div class="flex flex-col gap-24 md:gap-32 relative z-10">
+<!-- Top Row: Orange Sauce Story (Text Left, Image Right) -->
+<div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+<!-- Text Container -->
+<div class="w-full md:w-1/2 relative order-2 md:order-1">
+<!-- Morphing Blob Background -->
+<div class="absolute inset-0 bg-cream animate-morph -z-10 scale-110 shadow-brutal border-thick border-charcoal"></div>
+<div class="p-8 md:p-12 relative z-10">
+<h3 class="text-3xl font-bold text-primary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">local_dining</span>
+              獨家秘製橘醬
+            </h3>
+<p class="text-lg md:text-xl leading-relaxed text-charcoal font-medium">
+              獨家秘製橘醬，酸甜濃郁的完美比例，吃過就回不去！我們將新鮮番茄的酸甜與特調奶香完美融合，創造出這款讓人口水直流的靈魂醬汁。
+            </p>
+<div class="mt-8 flex items-center gap-2 text-primary font-bold">
+<span>探索美味秘密</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Image Container -->
+<div class="w-full md:w-1/2 order-1 md:order-2">
+<div class="relative transform rotate-3 hover:rotate-0 transition-transform duration-300">
+<!-- Tape Graphic -->
+<div class="absolute -top-4 -left-4 w-20 h-8 bg-mustard opacity-80 shadow-sm z-20 transform -rotate-6 border border-charcoal"></div>
+<!-- Image Frame -->
+<div class="bg-white p-4 pb-12 border-thick shadow-brutal rounded-lg relative overflow-hidden group">
+<div class="aspect-square bg-gray-200 rounded overflow-hidden">
+<img alt="close up of creamy orange sauce pasta with clams in a rustic bowl, warm appetizing lighting" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-in-out" data-alt="close up of creamy orange sauce pasta with clams in a rustic bowl, warm appetizing lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCL0eGGewf_CvnwumbM9GCLTxRm_d9VRmIUsyEV___WIhsSXTcI58uwZPjB0xhiYJjzJHTj-lj2OMT2U_cuoZHK-XQg7BijZNulPJNJSK2tYP-gdQZRm9ZQtzuDlucwdJjebp6L0xMFqIh6DwLbt45yFrlF6pQMr_RfFccbo-qJOsxUkly2rc1pyDa_Wz1Jbesi9JbG-glMKS_T8x7VlqES5lnFwDUlQj4nK4GUbC-exZYR-ZkB_Oq02W-TpkJ06fWy4tfy13k0xd4"/>
+</div>
+<p class="absolute bottom-3 left-0 right-0 text-center font-bold text-xl text-charcoal font-display">
+                #傳奇橘醬
+              </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Row: Interior Vibe (Image Left, Text Right) -->
+<div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+<!-- Image Container -->
+<div class="w-full md:w-1/2 relative">
+<!-- Leafy Branch Decorations -->
+<div class="absolute -top-12 -left-8 text-forest z-20 transform -rotate-12">
+<svg fill="none" height="120" viewbox="0 0 100 150" width="80" xmlns="http://www.w3.org/2000/svg">
+<path d="M50 150 Q50 80 10 20" stroke="currentColor" stroke-linecap="round" stroke-width="4"></path>
+<path d="M45 100 Q80 90 90 50" stroke="currentColor" stroke-linecap="round" stroke-width="4"></path>
+<path d="M48 120 Q20 110 15 80" stroke="currentColor" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+</div>
+<div class="relative transform -rotate-3 hover:rotate-0 transition-transform duration-300">
+<!-- Tape Graphic -->
+<div class="absolute -top-5 right-10 w-24 h-10 bg-primary/80 shadow-sm z-20 transform rotate-12 border border-charcoal"></div>
+<!-- Image Frame -->
+<div class="bg-white p-4 pb-12 border-thick shadow-brutal rounded-lg relative overflow-hidden group">
+<div class="aspect-[4/3] bg-gray-200 rounded overflow-hidden">
+<img alt="cozy restaurant interior with industrial concrete walls, warm pendant lights, and abundant green plants hanging from the ceiling" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="cozy restaurant interior with industrial concrete walls, warm pendant lights, and abundant green plants hanging from the ceiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7tDaL7Orr4cN9cBxuUBTJHUrKnICpixYLlUB1XlVcF5qwwwgMGfsdUDe68XzQgC_KHGWEeA8l-dfL4aJxip9Vvx4xd6_d8eNKtRn20gvhrIH3d3dKaiX4hRqKLEkGbJ8an66xMYhXrX3R4TyEXiCA2JJzR1sJX-hA8jsYw6-rh3Hvxt85cQU2NWYn_hFYnVwjlcaGuNYLzsWkmNCBnAoyi2veBw-F34fKKf6HozyS8oy8AiZxpxdwqxY-Q7I8PGPzOlmS6uGUnwo"/>
+</div>
+<p class="absolute bottom-3 left-0 right-0 text-center font-bold text-xl text-charcoal font-display">
+                #最chill空間
+              </p>
+</div>
+</div>
+</div>
+<!-- Text Container -->
+<div class="w-full md:w-1/2">
+<div class="bg-white border-thick shadow-brutal p-8 md:p-12 rounded-lg relative">
+<!-- Sparkle Accent -->
+<div class="absolute -top-6 -right-6 text-mustard text-6xl select-none pointer-events-none">
+              ✧
+            </div>
+<h3 class="text-3xl font-bold text-charcoal mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-forest" style="font-variation-settings: 'FILL' 1;">park</span>
+              森林系工業風
+            </h3>
+<p class="text-lg md:text-xl leading-relaxed text-charcoal/90 font-medium">
+              結合粗獷工業風與生機盎然的森林植栽，打造台中逢甲最 chill 的用餐空間。不論是情侶約會、朋友聚餐，每一個角落都能拍出質感大片。
+            </p>
+<div class="mt-8 flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-cream border-2 border-charcoal rounded-full font-bold text-sm">#網美打卡點</span>
+<span class="px-4 py-2 bg-cream border-2 border-charcoal rounded-full font-bold text-sm">#聚餐首選</span>
+<span class="px-4 py-2 bg-cream border-2 border-charcoal rounded-full font-bold text-sm">#舒適沙發區</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>
